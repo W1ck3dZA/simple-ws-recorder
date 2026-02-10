@@ -1,0 +1,17 @@
+{
+  "name": "simple-ws-recorder",
+  "version": "2.1.0",
+  "description": "Simple WebSocket audio recorder that saves incoming audio streams as WAV files",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "minimist": "^1.2.8",
+    "wav": "^1.0.2",
+    "ws": "^8.18.0"
+  }
+}
